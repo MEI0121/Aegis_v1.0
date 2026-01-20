@@ -1,0 +1,44 @@
+[
+  {
+    "inputs": [],
+    "name": "getPortfolioStatus",
+    "outputs": [
+      { "internalType": "uint256", "name": "totalValueUSD", "type": "uint256" },
+      { "internalType": "uint256[4]", "name": "valuesUSD", "type": "uint256[4]" },
+      { "internalType": "uint256[4]", "name": "currentWeights", "type": "uint256[4]" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "getDrift",
+    "outputs": [
+      { "internalType": "int256[4]", "name": "drifts", "type": "int256[4]" },
+      { "internalType": "bool", "name": "needsRebalance", "type": "bool" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "address", "name": "target", "type": "address" },
+      { "internalType": "bytes", "name": "data", "type": "bytes" },
+      { "internalType": "uint256", "name": "nonce", "type": "uint256" },
+      { "internalType": "uint256", "name": "deadline", "type": "uint256" },
+      { "internalType": "bytes", "name": "sigAgent", "type": "bytes" },
+      { "internalType": "bytes", "name": "sigManager", "type": "bytes" }
+    ],
+    "name": "executeRebalance",
+    "outputs": [],
+    "stateMutability": "external",
+    "type": "function"
+  },
+  {
+    "inputs": [{ "internalType": "address", "name": "", "type": "address" }],
+    "name": "nonces",
+    "outputs": [{ "internalType": "uint256", "name": "", "type": "uint256" }],
+    "stateMutability": "view",
+    "type": "function"
+  }
+]
