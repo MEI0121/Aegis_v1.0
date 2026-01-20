@@ -1,0 +1,24 @@
+# --- Python 忽略 ---
+__pycache__/
+*.py[cod]
+# 你的虚拟环境在 backend 下，这里写通用规则防漏
+.venv/
+venv/
+env/
+
+# --- Node/Frontend 忽略 ---
+node_modules/
+dist/
+build/
+.DS_Store
+
+# --- IDE/编辑器 忽略 (根据你的截图添加) ---
+.idea/
+.vscode/
+.jbeval/
+*.swp
+
+# --- 安全忽略 ---
+# 比赛提交时，如果评委需要直接运行，有时保留 .env 会方便一点
+# 但如果是公开仓库，一定要忽略！你自己决定是否注释下面这行：
+.env
