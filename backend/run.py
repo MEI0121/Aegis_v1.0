@@ -2,7 +2,7 @@ import sys
 import os
 
 # 确保 src 目录在 python 的搜索路径中
-sys.path.append(os.path.join(os.path.dirname(__file__), 'src'))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 from src.api.app import app
 

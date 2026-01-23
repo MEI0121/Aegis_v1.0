@@ -11,8 +11,8 @@ const ComplianceView: React.FC = () => {
   const handleScan = async () => {
     if (!address) return;
     setLoading(true);
-    const result = await checkCompliance(address);
-    setReport(result);
+    // const result = await checkCompliance(address);
+    // setReport(result);
     setLoading(false);
   };
 
