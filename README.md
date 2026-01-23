@@ -11,7 +11,7 @@
 
 ## 🛠️ Project Structure
 - `backend/`: Python/Flask server with AI logic & Web3 signer.
-- `frontend/dashboard/`: React + Vite dashboard for portfolio monitoring.
+- `frontend/aegis-agency/`: React + Vite dashboard for portfolio monitoring.
 
 ## 🚀 Quick Start (Windows)
 
@@ -33,10 +33,11 @@ python run.py
 
 ### Frontend
 ```bash
-cd frontend/dashboard
+cd frontend/aegis-agency
 npm install
 npm run dev
 ```
 
 ## ⚠️ Requirements
+
 Python 3.8+, Node.js 16+, MetaMask Wallet
