@@ -14,8 +14,8 @@ timeout /t 3 /nobreak >nul
 
 :: 2. Start the front-end
 echo [2/2] Starting React frontend...
-:: Go to the frontend/dashboard folder -> npm run dev
-start "Aegis Frontend" cmd /k "cd frontend\dashboard && npm run dev"
+:: Go to the frontend folder -> npm run dev
+start "Aegis Frontend" cmd /k "cd frontend\aegis-agency && npm run dev"
 
 echo.
 echo ✅ All services have been started!
